@@ -1,0 +1,12 @@
+{
+    "instances": [
+        {
+            "port": 8443,
+            "server_key_path": "server_key.pem",
+            "server_cert_path": "server_cert.pem",
+            "client_ca_path": "ca_cert.pem",
+            "debug": false,
+            "bind_ip": "0.0.0.0"
+        }
+    ]
+}
